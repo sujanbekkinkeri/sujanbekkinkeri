@@ -43,8 +43,8 @@
 
 ## 🌐 Live Projects
 
-* 🔗 Netflix Dashboard
-* 🔗 Data Insights App
+* 🔗 Netflix Dashboard https://netflix-dashboard-uocdssas5mxvjru9hgxkhq.streamlit.app/
+* 🔗 Data Insights App https://data-insights-app-mtbyd7z6b8bebd6qzcm5uk.streamlit.app/
 
 ---
 
